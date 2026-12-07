@@ -1,0 +1,13 @@
+{
+  "name": "tg-sender-panel",
+  "version": "2.0.0",
+  "description": "Multi-account dark Telegram sender panel with loop and 2FA",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "telegram": "^2.26.22"
+  }
+}
