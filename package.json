@@ -1,0 +1,13 @@
+{
+  "name": "tg-sender-panel",
+  "version": "3.0.0",
+  "description": "Multi-account, multi-chat concurrent loop Telegram sender panel",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "telegram": "^2.26.22"
+  }
+}
