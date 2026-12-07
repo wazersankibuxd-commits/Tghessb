@@ -1,0 +1,16 @@
+{
+  "name": "telegram-simple-panel",
+  "version": "1.0.0",
+  "description": "Basit siyah temalı Telegram panel - API ID / Hash, oturum, mesaj gönderme",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "telegram": "^2.26.22"
+  }
+}
