@@ -1,0 +1,18 @@
+{
+  "name": "wazer-wp-manager",
+  "version": "5.2.0",
+  "description": "Wazer WhatsApp Manager - Eslesme Kodu, Otomatik Grup Cekme, Kalici Oturum, Railway Uyumlu",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.8",
+    "express": "^4.18.2",
+    "pino": "^8.19.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
