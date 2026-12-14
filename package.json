@@ -1,18 +1,18 @@
 {
-  "name": "wazer-wp-userbot",
-  "version": "5.2.0",
-  "description": "Wazer WP Manager - Çoklu WhatsApp Hesabı, Eşleştirme Kodu, Oto Grup, Kalıcı Oturum, Typing, Prefix",
+  "name": "wazer-wp-manager",
+  "version": "5.0.0",
+  "description": "Wazer WhatsApp Manager - Çoklu Hesap, Eşleştirme Kodu, Otomatik Grup Çekme, Kalıcı Oturum",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "latest",
-    "express": "^4.21.2",
-    "pino": "^9.5.0"
+    "@whiskeysockets/baileys": "^6.7.8",
+    "express": "^4.18.2",
+    "pino": "^8.19.0"
   },
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=18.0.0"
   },
   "author": "Wazer",
   "license": "MIT"
