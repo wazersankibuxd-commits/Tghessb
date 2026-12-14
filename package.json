@@ -1,0 +1,19 @@
+{
+  "name": "wazer-wp-userbot",
+  "version": "5.0.0",
+  "description": "Wazer WP Manager - Çoklu WhatsApp Hesabı, Eşleştirme Kodu, Oto Grup, Kalıcı Oturum, Typing, Prefix",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "express": "^4.21.2",
+    "pino": "^9.5.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "author": "Wazer",
+  "license": "MIT"
+}
