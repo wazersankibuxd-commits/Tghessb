@@ -1,0 +1,13 @@
+{
+  "name": "discord-multi-account-controller",
+  "version": "1.0.0",
+  "description": "Minimal dark web panel for Discord user token accounts, auto guild/text/voice channel sync, persistent voice stay, typing indicator, speed control, and infinite message loop",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js-selfbot-v13": "^3.6.3",
+    "express": "^4.21.2"
+  }
+}
