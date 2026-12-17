@@ -1,0 +1,16 @@
+{
+  "name": "guney-inat-tool",
+  "version": "2.0.0",
+  "description": "GUNEY INAT TOOL - Discord, Telegram ve WhatsApp coklu hesap ve bot paneli (Railway uyumlu)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.16",
+    "discord.js-selfbot-v13": "^3.6.3",
+    "express": "^4.21.2",
+    "pino": "^9.6.0",
+    "telegram": "^2.26.22"
+  }
+}
