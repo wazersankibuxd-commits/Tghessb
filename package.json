@@ -1,0 +1,17 @@
+{
+  "name": "wp-bot-panel",
+  "version": "1.0.0",
+  "description": "WhatsApp Multi-Bot Panel with Pairing Code & Persistent Sessions",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.12",
+    "express": "^4.19.2",
+    "pino": "^9.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
