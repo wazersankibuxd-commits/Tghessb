@@ -1,0 +1,14 @@
+{
+  "name": "guney-tool",
+  "version": "3.2.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.16",
+    "express": "^4.21.2",
+    "pino": "^9.5.0",
+    "ws": "^8.18.0"
+  }
+}
