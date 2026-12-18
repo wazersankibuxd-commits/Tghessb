@@ -1,0 +1,12 @@
+{
+  "name": "tg-mesaj-botu",
+  "version": "1.0.0",
+  "description": "Kalıcı oturumlu Telegram mesaj botu paneli",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
